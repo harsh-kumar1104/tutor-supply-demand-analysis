@@ -1,0 +1,11 @@
+defect,rows_injected
+availability: 12-hour clock format,1057
+availability: end time earlier than start (typed the wrong way round),46
+availability: exact duplicate rows,58
+lessons: duration over 5 hours (room left open),426
+lessons: exact duplicate rows,795
+offers: exact duplicate rows,1412
+offers: response stamped before the offer (phone clock),223
+requests: exact duplicate rows,174
+requests: missing student time zone,220
+tutors: exact duplicate rows,17

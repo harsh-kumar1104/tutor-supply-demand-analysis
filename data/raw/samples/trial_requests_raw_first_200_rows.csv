@@ -1,0 +1,201 @@
+request_id,requested_at_utc,subject,country,student_timezone,preferred_start_utc,offer_waves,outcome,allotted_at_utc,allotted_tutor_id,trial_completed,became_customer,first_package_usd
+TR000001,2026-01-01 01:58:00,Math,Singapore,,2026-01-05 12:00:00,2,Filled at requested time,2026-01-01 04:48:51,T00045,1,0,
+TR000002,2026-01-01 02:19:00,Python,Australia,Australia/Sydney,2026-01-03 01:00:00,1,Filled at requested time,2026-01-01 02:36:06,T00441,0,0,
+TR000003,2026-01-01 03:31:00,Spanish,Australia,Australia/Sydney,2026-01-01 22:00:00,2,Filled at requested time,2026-01-01 05:37:32,T00915,1,1,155.73
+TR000004,2026-01-01 04:05:00,Math,Australia,Australia/Sydney,2026-01-04 05:00:00,2,Filled at requested time,2026-01-01 06:19:22,T00045,1,0,
+TR000005,2026-01-01 04:48:00,Math,Australia,Australia/Sydney,2026-01-04 22:00:00,1,Filled at requested time,2026-01-01 05:35:22,T01113,1,0,
+TR000006,2026-01-01 06:46:00,Math,India,Asia/Kolkata,2026-01-06 11:30:00,4,Moved to another time,2026-01-02 00:00:09,T01180,1,0,
+TR000007,2026-01-01 07:32:00,Guitar,United Arab Emirates,Asia/Dubai,2026-01-03 09:00:00,2,Filled at requested time,2026-01-01 09:49:42,T01031,1,1,301.33
+TR000008,2026-01-01 07:36:00,Math,Australia,Australia/Sydney,2026-01-02 08:00:00,1,Filled at requested time,2026-01-01 08:29:50,T00664,1,0,
+TR000009,2026-01-01 07:49:00,Spanish,Australia,Australia/Sydney,2026-01-03 05:00:00,4,Moved to another time,2026-01-01 18:57:49,T01373,0,0,
+TR000010,2026-01-01 08:02:00,Piano,Australia,Australia/Sydney,2026-01-02 06:00:00,1,Filled at requested time,2026-01-01 08:46:07,T00456,1,0,
+TR000011,2026-01-01 08:18:00,English,Australia,Australia/Sydney,2026-01-03 03:00:00,1,Filled at requested time,2026-01-01 08:58:22,T01299,0,0,
+TR000012,2026-01-01 09:26:00,math ,United Kingdom,Europe/London,2026-01-04 16:00:00,1,Filled at requested time,2026-01-01 10:13:20,T00077,1,1,232.58
+TR000013,2026-01-01 10:41:00,Math,United Kingdom,Europe/London,2026-01-04 12:00:00,1,Filled at requested time,2026-01-01 11:26:06,T01282,0,0,
+TR000014,2026-01-01 11:42:00,SAT,United Arab Emirates,Asia/Dubai,2026-01-02 12:00:00,1,Filled at requested time,2026-01-01 11:54:47,T01188,0,0,
+TR000015,2026-01-01 12:14:00,Physics,India,Asia/Kolkata,2026-01-04 08:30:00,4,Moved to another time,2026-01-02 18:26:17,T01270,1,1,288.94
+TR000016,2026-01-01 13:45:00,Physics,Canada,America/Toronto,2026-01-03 18:00:00,2,Filled at requested time,2026-01-01 16:14:50,T00768,1,0,
+TR000017,2026-01-01 14:02:00,English,United States,America/New_York,2026-01-04 22:00:00,2,Filled at requested time,2026-01-01 16:14:09,T00390,0,0,
+TR000018,2026-01-01 14:05:00,Computer Science,United States,America/New_York,2026-01-04 18:00:00,4,Filled at requested time,2026-01-01 20:27:00,T01409,0,0,
+TR000019,2026-01-01 14:31:00,Spanish,United States,America/New_York,2026-01-03 19:00:00,1,Filled at requested time,2026-01-01 14:39:45,T01011,0,0,
+TR000020,2026-01-01 14:45:00,Biology,United Kingdom,Europe/London,2026-01-04 11:00:00,1,Filled at requested time,2026-01-01 14:52:02,T00848,1,0,
+TR000021,2026-01-01 14:53:00,Math,United States,America/New_York,2026-01-05 15:00:00,1,Filled at requested time,2026-01-01 15:08:35,T01244,1,1,218.68
+TR000022,2026-01-01 15:21:00,Computer Science,India,Asia/Kolkata,2026-01-03 05:30:00,4,Filled at requested time,2026-01-01 21:54:53,T00755,1,1,186.91
+TR000023,2026-01-01 15:27:00,physics,United Kingdom,Europe/London,2026-01-03 13:00:00,2,Filled at requested time,2026-01-01 17:34:19,T00361,1,1,215.85
+TR000024,2026-01-01 16:19:00,AP Calculus,United States,America/New_York,2026-01-03 16:00:00,3,Filled at requested time,2026-01-01 20:43:34,T00125,1,0,
+TR000025,2026-01-01 16:52:00,Math,India,Asia/Kolkata,2026-01-03 10:30:00,1,Filled at requested time,2026-01-01 17:08:45,T01254,1,0,
+TR000026,2026-01-01 17:20:00,Chemistry,Canada,America/Vancouver,2026-01-03 18:00:00,1,Filled at requested time,2026-01-01 17:59:41,T00287,0,0,
+TR000027,2026-01-01 17:29:00,Math,United Kingdom,Europe/London,2026-01-04 15:00:00,4,Filled at requested time,2026-01-01 23:34:50,T00480,1,1,438.29
+TR000028,2026-01-01 17:37:00,Guitar,USA,America/Denver,2026-01-02 22:00:00,2,Filled at requested time,2026-01-01 20:08:04,T00326,1,0,
+TR000029,2026-01-01 18:00:00,Physics,United Kingdom,Europe/London,2026-01-05 17:00:00,2,Filled at requested time,2026-01-01 20:11:38,T00071,1,0,
+TR000030,2026-01-01 18:44:00,spanish ,United States,America/New_York,2026-01-03 19:00:00,1,Filled at requested time,2026-01-01 18:59:38,T00487,1,0,
+TR000031,2026-01-01 18:57:00,Computer Science,United States,America/Denver,2026-01-04 18:00:00,3,Filled at requested time,2026-01-01 23:29:46,T00746,0,0,
+TR000032,2026-01-01 18:59:00,Piano,United States,America/New_York,2026-01-02 14:00:00,2,Filled at requested time,2026-01-01 21:23:46,T00720,1,1,455.21
+TR000033,2026-01-01 19:04:00,English,United States,America/New_York,2026-01-02 22:00:00,3,Filled at requested time,2026-01-02 01:04:00,T00733,0,0,
+TR000034,2026-01-01 19:06:00,Chemistry,United States,America/Denver,2026-01-02 23:00:00,3,Filled at requested time,2026-01-01 23:56:11,T00567,1,0,
+TR000035,2026-01-01 19:11:00,Piano,United Kingdom,Europe/London,2026-01-03 12:00:00,1,Filled at requested time,2026-01-01 19:16:14,T00995,1,1,283.83
+TR000036,2026-01-01 20:17:00,Physics,United States,America/Chicago,2026-01-03 00:00:00,3,Filled at requested time,2026-01-02 00:32:24,T00768,1,0,
+TR000037,2026-01-01 20:22:00,Computer Science,United States,America/Chicago,2026-01-02 20:00:00,2,Filled at requested time,2026-01-01 22:45:13,T00612,1,0,
+TR000038,2026-01-01 20:23:00,Computer Science,Canada,America/Toronto,2026-01-05 23:00:00,1,Filled at requested time,2026-01-01 20:50:39,T00622,1,1,104.37
+TR000039,2026-01-01 20:32:00,Chemistry,United States,America/Denver,2026-01-02 17:00:00,2,Filled at requested time,2026-01-02 00:09:28,T00550,0,0,
+TR000040,2026-01-01 21:05:00,Math,United States,America/Los_Angeles,2026-01-07 02:00:00,2,Filled at requested time,2026-01-01 23:43:16,T00489,0,0,
+TR000041,2026-01-01 21:10:00,Comp Sci,United States,America/New_York,2026-01-03 18:00:00,2,Filled at requested time,2026-01-02 01:10:00,T01146,1,1,319.88
+TR000041,2026-01-01 21:10:00,Comp Sci,United States,America/New_York,2026-01-03 18:00:00,2,Filled at requested time,2026-01-02 01:10:00,T01146,1,1,319.88
+TR000042,2026-01-01 21:38:00,Physics,United States,America/Chicago,2026-01-02 23:00:00,1,Filled at requested time,2026-01-01 22:18:16,T01270,0,0,
+TR000043,2026-01-01 21:47:00,Biology,United Kingdom,Europe/London,2026-01-05 21:00:00,3,Filled at requested time,2026-01-02 02:54:42,T00022,1,0,
+TR000044,2026-01-01 22:01:00,Math,United States,America/Los_Angeles,2026-01-03 02:00:00,2,Filled at requested time,2026-01-02 00:06:11,T01101,1,0,
+TR000045,2026-01-01 22:03:00,Math,United States,America/New_York,2026-01-04 16:00:00,1,Filled at requested time,2026-01-01 23:55:56,T01181,1,0,
+TR000046,2026-01-01 22:34:00,Singing,United States,America/Los_Angeles,2026-01-05 03:00:00,1,Filled at requested time,2026-01-01 23:01:42,T00465,1,0,
+TR000047,2026-01-01 22:36:00,SAT Prep,United States,America/New_York,2026-01-03 20:00:00,4,"Lost, no tutor found",,,0,0,
+TR000048,2026-01-01 23:12:00,English,Australia,Australia/Sydney,2026-01-05 06:00:00,2,Filled at requested time,2026-01-02 01:20:35,T00819,1,0,
+TR000049,2026-01-01 23:17:00,French,USA,America/New_York,2026-01-03 14:00:00,1,Filled at requested time,2026-01-01 23:27:33,T00861,1,0,
+TR000050,2026-01-01 23:50:00,Math,United States,America/Chicago,2026-01-03 18:00:00,4,Filled at requested time,2026-01-02 06:10:50,T01389,0,0,
+TR000051,2026-01-02 00:07:00,Chemistry,Australia,Australia/Sydney,2026-01-04 08:00:00,3,Filled at requested time,2026-01-02 04:35:47,T00145,1,1,306.86
+TR000052,2026-01-02 00:15:00,Computer Science,United States,America/New_York,2026-01-04 16:00:00,1,Filled at requested time,2026-01-02 02:15:00,T00778,0,0,
+TR000053,2026-01-02 00:25:00,SAT,US,America/New_York,2026-01-05 21:00:00,4,Filled at requested time,2026-01-02 08:25:00,T00563,1,0,
+TR000054,2026-01-02 00:34:00,Physics,USA,America/Los_Angeles,2026-01-03 23:00:00,3,Filled at requested time,2026-01-02 05:00:25,T00065,1,1,262.08
+TR000055,2026-01-02 00:38:00,Guitar,Singapore,Asia/Singapore,2026-01-04 04:00:00,2,Filled at requested time,2026-01-02 03:13:55,T00453,1,0,
+TR000056,2026-01-02 00:42:00,Biology,United States,America/New_York,2026-01-02 22:00:00,2,Filled at requested time,2026-01-02 03:08:58,T00213,1,0,
+TR000057,2026-01-02 01:06:00,Math,Australia,Australia/Sydney,2026-01-04 00:00:00,1,Filled at requested time,2026-01-02 01:24:09,T00719,0,0,
+TR000058,2026-01-02 01:16:00,Singing,United States,America/New_York,2026-01-04 15:00:00,1,Filled at requested time,2026-01-02 02:01:30,T00465,1,1,178.74
+TR000059,2026-01-02 01:33:00,AP Calculus,United States,America/New_York,2026-01-05 22:00:00,1,Filled at requested time,2026-01-02 02:18:07,T01104,1,1,757.57
+TR000060,2026-01-02 01:56:00,SAT Prep,United States,America/New_York,2026-01-02 16:00:00,2,Filled at requested time,2026-01-02 04:15:18,T00363,0,0,
+TR000061,2026-01-02 01:57:00,Computer Science,United States,America/New_York,2026-01-03 20:00:00,2,Filled at requested time,2026-01-02 04:50:53,T00164,1,1,303.72
+TR000062,2026-01-02 02:53:00,AP Calculus,United States,America/New_York,2026-01-03 19:00:00,2,Filled at requested time,2026-01-02 05:34:10,T00219,0,0,
+TR000063,2026-01-02 03:14:00,math ,United States,America/New_York,2026-01-04 19:00:00,1,Filled at requested time,2026-01-02 03:35:20,T01401,1,1,574.98
+TR000064,2026-01-02 03:16:00,Piano,USA,America/New_York,2026-01-03 17:00:00,1,Filled at requested time,2026-01-02 04:21:34,T00377,1,1,218.04
+TR000065,2026-01-02 03:20:00,Python,United States,America/Chicago,2026-01-03 00:00:00,2,Filled at requested time,2026-01-02 06:58:08,T01094,1,0,
+TR000066,2026-01-02 04:04:00,Computer Science,United States,America/Chicago,2026-01-03 21:00:00,4,Filled at requested time,2026-01-02 10:31:46,T00111,1,1,385.10
+TR000067,2026-01-02 04:26:00,Biology,United States,America/Los_Angeles,2026-01-03 02:00:00,2,Filled at requested time,2026-01-02 07:00:38,T00911,1,1,179.31
+TR000068,2026-01-02 04:44:00,Math,United States,America/Los_Angeles,2026-01-04 17:00:00,4,Moved to another time,2026-01-02 19:16:34,T01043,0,0,
+TR000069,2026-01-02 05:16:00,French,United Arab Emirates,Asia/Dubai,2026-01-05 12:00:00,1,Filled at requested time,2026-01-02 05:43:38,T01343,1,0,
+TR000070,2026-01-02 06:03:00,Chemistry,United States,America/Los_Angeles,2026-01-03 00:00:00,3,Filled at requested time,2026-01-02 11:47:53,T00982,1,0,
+TR000071,2026-01-02 08:56:00,Piano,United Arab Emirates,Asia/Dubai,2026-01-05 16:00:00,3,Filled at requested time,2026-01-02 13:04:27,T01342,1,0,
+TR000072,2026-01-02 09:37:00,French,GB,Europe/London,2026-01-04 15:00:00,2,Filled at requested time,2026-01-02 11:53:56,T00851,1,0,
+TR000073,2026-01-02 10:22:00,Math,Australia,Australia/Sydney,2026-01-03 23:00:00,1,Filled at requested time,2026-01-02 10:43:58,T00719,1,0,
+TR000074,2026-01-02 10:38:00,AP Calculus,United Kingdom,Europe/London,2026-01-04 14:00:00,2,Filled at requested time,2026-01-02 12:59:48,T01007,1,0,
+TR000075,2026-01-02 11:21:00,Biology,United Arab Emirates,Asia/Dubai,2026-01-04 15:00:00,1,Filled at requested time,2026-01-02 12:27:18,T00848,1,0,
+TR000076,2026-01-02 11:53:00,English,Singapore,Asia/Singapore,2026-01-03 04:00:00,2,Filled at requested time,2026-01-02 14:09:56,T00335,1,0,
+TR000077,2026-01-02 13:17:00,Comp Sci,Canada,America/Toronto,2026-01-03 17:00:00,4,Filled at requested time,2026-01-02 20:28:45,T00937,1,1,88.83
+TR000078,2026-01-02 13:31:00,English,United Kingdom,Europe/London,2026-01-03 14:00:00,1,Filled at requested time,2026-01-02 14:08:03,T01238,1,0,
+TR000079,2026-01-02 13:57:00,ESL,United States,America/New_York,2026-01-06 15:00:00,1,Filled at requested time,2026-01-02 14:52:09,T01238,1,0,
+TR000080,2026-01-02 14:41:00,French,United Kingdom,Europe/London,2026-01-04 14:00:00,1,Filled at requested time,2026-01-02 15:04:01,T00598,1,0,
+TR000081,2026-01-02 15:06:00,Maths,United States,America/Chicago,2026-01-04 22:00:00,2,Filled at requested time,2026-01-02 17:53:17,T01401,1,0,
+TR000082,2026-01-02 15:42:00,Computer Science,United States,America/Chicago,2026-01-04 22:00:00,4,Filled at requested time,2026-01-02 21:51:23,T00723,1,0,
+TR000083,2026-01-02 15:48:00,Math,US,America/New_York,2026-01-05 00:00:00,1,Filled at requested time,2026-01-02 16:49:55,T00489,1,0,
+TR000084,2026-01-02 16:28:00,French,United States,America/New_York,2026-01-04 21:00:00,4,Filled at requested time,2026-01-02 22:34:10,T01228,1,1,622.14
+TR000085,2026-01-02 16:37:00,Math,United States,America/Chicago,2026-01-06 01:00:00,2,Filled at requested time,2026-01-02 18:43:38,T01254,1,1,167.30
+TR000086,2026-01-02 16:38:00,AP Calculus,United Arab Emirates,Asia/Dubai,2026-01-04 13:00:00,1,Filled at requested time,2026-01-02 18:38:00,T01245,1,0,
+TR000087,2026-01-02 16:40:00,Math,Canada,America/Toronto,2026-01-05 15:00:00,1,Filled at requested time,2026-01-02 16:56:05,T01418,0,0,
+TR000088,2026-01-02 17:02:00,Guitar,UAE,Asia/Dubai,2026-01-04 09:00:00,4,Moved to another time,2026-01-03 06:51:29,T00686,0,0,
+TR000089,2026-01-02 17:47:00,SAT,United Kingdom,Europe/London,2026-01-03 15:00:00,3,Filled at requested time,2026-01-02 22:15:07,T00736,1,0,
+TR000090,2026-01-02 17:53:00,SAT,United States,America/Chicago,2026-01-03 22:00:00,1,Filled at requested time,2026-01-02 19:23:02,T00012,1,0,
+TR000091,2026-01-02 18:04:00,English,United Kingdom,Europe/London,2026-01-06 15:00:00,4,Filled at requested time,2026-01-03 00:32:40,T01405,1,0,
+TR000092,2026-01-02 18:16:00,Guitar,United States,America/Los_Angeles,2026-01-04 23:00:00,3,Filled at requested time,2026-01-02 22:29:03,T00426,0,0,
+TR000093,2026-01-02 19:16:00,English,United States,America/New_York,2026-01-06 01:00:00,1,Filled at requested time,2026-01-02 20:14:18,T00613,1,1,99.45
+TR000094,2026-01-02 19:27:00,Math,US,America/Los_Angeles,2026-01-05 02:00:00,2,Filled at requested time,2026-01-02 21:49:17,T00650,1,1,210.97
+TR000095,2026-01-02 20:41:00,English,United States,America/New_York,2026-01-07 00:00:00,2,Filled at requested time,2026-01-02 22:56:42,T00627,1,1,296.02
+TR000096,2026-01-02 21:04:00,Piano,United States,America/New_York,2026-01-06 01:00:00,2,Filled at requested time,2026-01-02 23:51:24,T00244,1,0,
+TR000097,2026-01-02 21:56:00,Chemistry,United States,America/Denver,2026-01-06 00:00:00,1,Filled at requested time,2026-01-02 22:04:41,T00459,0,0,
+TR000098,2026-01-02 22:03:00,SAT,United States,America/Chicago,2026-01-04 18:00:00,2,Filled at requested time,2026-01-03 01:03:58,T00850,1,0,
+TR000099,2026-01-02 22:05:00,Chemistry,Australia,Australia/Sydney,2026-01-06 08:00:00,2,Filled at requested time,2026-01-03 00:24:37,T00218,1,0,
+TR000100,2026-01-02 23:13:00,Math,United States,America/Chicago,2026-01-04 18:00:00,3,Filled at requested time,2026-01-03 03:41:02,T00289,1,0,
+TR000101,2026-01-03 00:09:00,CS,United States,America/Los_Angeles,2026-01-06 04:00:00,3,Filled at requested time,2026-01-03 04:25:18,T00937,1,1,222.11
+TR000102,2026-01-03 00:29:00,Guitar,Singapore,Asia/Singapore,2026-01-07 11:00:00,2,Filled at requested time,2026-01-03 02:56:18,T00909,1,0,
+TR000103,2026-01-03 01:10:00,SAT,United States,America/New_York,2026-01-04 22:00:00,3,Filled at requested time,2026-01-03 05:24:17,T01169,1,0,
+TR000104,2026-01-03 01:47:00,Python,United States,America/Denver,2026-01-04 01:00:00,1,Filled at requested time,2026-01-03 01:59:43,T00980,0,0,
+TR000105,2026-01-03 02:26:00,Chemistry,Canada,America/Toronto,2026-01-04 16:00:00,1,Filled at requested time,2026-01-03 03:04:28,T00653,1,1,60.00
+TR000106,2026-01-03 03:15:00,SAT,United States,America/New_York,2026-01-03 19:00:00,4,Filled at requested time,2026-01-03 09:27:30,T01317,1,0,
+TR000107,2026-01-03 03:40:00,English,United States,America/New_York,2026-01-05 18:00:00,4,Filled at requested time,2026-01-03 09:58:40,T00735,1,0,
+TR000108,2026-01-03 03:53:00,SAT,United States,America/New_York,2026-01-04 23:00:00,2,Filled at requested time,2026-01-03 06:06:27,T00623,1,0,
+TR000109,2026-01-03 05:08:00,Spanish,United States,America/Los_Angeles,2026-01-03 20:00:00,3,Filled at requested time,2026-01-03 09:25:05,T01226,1,0,
+TR000110,2026-01-03 05:48:00,Physics,United Arab Emirates,Asia/Dubai,2026-01-07 13:00:00,1,Filled at requested time,2026-01-03 06:05:05,T00768,1,0,
+TR000111,2026-01-03 05:57:00,Python,Canada,America/Vancouver,2026-01-05 03:00:00,1,Filled at requested time,2026-01-03 06:47:59,T00441,1,1,297.31
+TR000112,2026-01-03 06:09:00,Math,India,Asia/Kolkata,2026-01-06 14:30:00,3,Filled at requested time,2026-01-03 10:55:29,T00615,1,1,141.00
+TR000113,2026-01-03 07:16:00,Math,Australia,Australia/Sydney,2026-01-05 07:00:00,2,Filled at requested time,2026-01-03 09:34:44,T00606,1,1,317.83
+TR000114,2026-01-03 07:48:00,Python,United Arab Emirates,Asia/Dubai,2026-01-04 09:00:00,2,Filled at requested time,2026-01-03 09:54:26,T01394,0,0,
+TR000115,2026-01-03 07:53:00,SAT,India,Asia/Kolkata,2026-01-06 05:30:00,2,Filled at requested time,2026-01-03 10:10:48,T00265,1,1,298.41
+TR000116,2026-01-03 07:56:00,math ,India,Asia/Kolkata,2026-01-06 11:30:00,4,Filled at requested time,2026-01-03 14:40:29,T01401,0,0,
+TR000117,2026-01-03 09:25:00,Spanish,India,Asia/Kolkata,2026-01-06 11:30:00,3,Filled at requested time,2026-01-03 13:36:11,T00990,1,0,
+TR000118,2026-01-03 09:30:00,Piano,United Kingdom,Europe/London,2026-01-05 16:00:00,1,Filled at requested time,2026-01-03 09:45:51,T01010,1,1,255.58
+TR000119,2026-01-03 11:09:00,Physics,United Kingdom,Europe/London,2026-01-05 16:00:00,4,Filled at requested time,2026-01-03 17:34:45,T00137,1,0,
+TR000120,2026-01-03 12:22:00,Spanish,United Kingdom,Europe/London,2026-01-07 19:00:00,1,Filled at requested time,2026-01-03 13:18:40,T00915,1,1,191.73
+TR000121,2026-01-03 13:00:00,Piano,India,Asia/Kolkata,2026-01-04 09:30:00,4,Moved to another time,2026-01-04 08:32:14,T00805,1,0,
+TR000122,2026-01-03 14:40:00,Math,United States,America/Chicago,2026-01-04 19:00:00,2,Filled at requested time,2026-01-03 16:52:56,T00443,1,1,195.48
+TR000123,2026-01-03 14:46:00,Chemistry,Singapore,Asia/Singapore,2026-01-07 10:00:00,3,Filled at requested time,2026-01-03 18:56:31,T00907,1,0,
+TR000124,2026-01-03 14:57:00,Math,India,Asia/Kolkata,2026-01-07 12:30:00,2,Filled at requested time,2026-01-03 17:20:59,T01418,1,0,
+TR000125,2026-01-03 15:02:00,SAT,India,Asia/Kolkata,2026-01-04 11:30:00,1,Filled at requested time,2026-01-03 15:17:25,T00820,1,0,
+TR000126,2026-01-03 15:16:00,Physics,United States,America/Chicago,2026-01-07 22:00:00,2,Filled at requested time,2026-01-03 17:57:05,T01118,1,1,171.48
+TR000127,2026-01-03 16:05:00,Spanish,United States,America/New_York,2026-01-06 22:00:00,2,Filled at requested time,2026-01-03 18:20:43,T00619,1,0,
+TR000128,2026-01-03 16:21:00,Math,United States,America/New_York,2026-01-06 18:00:00,1,Filled at requested time,2026-01-03 16:42:44,T00136,1,0,
+TR000129,2026-01-03 16:27:00,Computer Science,United Kingdom,Europe/London,2026-01-06 19:00:00,1,Filled at requested time,2026-01-03 16:37:22,T00168,0,0,
+TR000130,2026-01-03 16:30:00,Guitar,United States,America/Chicago,2026-01-08 00:00:00,1,Filled at requested time,2026-01-03 17:11:11,T01357,1,1,102.27
+TR000131,2026-01-03 16:48:00,French,United Arab Emirates,Asia/Dubai,2026-01-06 15:00:00,1,Filled at requested time,2026-01-03 17:22:27,T00758,0,0,
+TR000132,2026-01-03 17:01:00,Piano,United States,America/Chicago,2026-01-05 22:00:00,1,Filled at requested time,2026-01-03 17:17:09,T00244,1,0,
+TR000133,2026-01-03 18:36:00,Spanish,United States,America/Chicago,2026-01-04 20:00:00,2,Filled at requested time,2026-01-03 20:45:29,T01011,0,0,
+TR000134,2026-01-03 19:07:00,Physics,United Kingdom,Europe/London,2026-01-06 20:00:00,2,Filled at requested time,2026-01-03 21:37:49,T00801,1,1,423.45
+TR000135,2026-01-03 19:15:00,AP Calculus,United States,America/New_York,2026-01-04 19:00:00,4,Moved to another time,2026-01-04 13:11:43,T00557,1,0,
+TR000136,2026-01-03 19:20:00,Spanish,United Kingdom,Europe/London,2026-01-05 18:00:00,1,Filled at requested time,2026-01-03 19:32:24,T00367,0,0,
+TR000137,2026-01-03 19:56:00,Singing,United States,America/New_York,2026-01-05 19:00:00,2,Filled at requested time,2026-01-03 22:23:12,T01051,1,0,
+TR000138,2026-01-03 20:00:00,Chemistry,United States,America/New_York,2026-01-07 01:00:00,1,Filled at requested time,2026-01-03 20:24:19,T00247,1,1,165.27
+TR000139,2026-01-03 20:46:00,Computer Science,United States,America/Chicago,2026-01-06 16:00:00,3,Filled at requested time,2026-01-04 01:43:58,T01186,1,1,241.80
+TR000140,2026-01-03 20:52:00,Guitar,United States,America/New_York,2026-01-04 23:00:00,2,Filled at requested time,2026-01-03 23:07:45,T00884,1,1,117.94
+TR000141,2026-01-03 21:57:00,French,United States,America/New_York,2026-01-05 21:00:00,3,Filled at requested time,2026-01-04 02:14:53,T00279,1,0,
+TR000142,2026-01-03 22:08:00,SAT,United States,America/New_York,2026-01-05 00:00:00,1,Filled at requested time,2026-01-03 22:47:13,T00183,1,0,
+TR000143,2026-01-03 22:13:00,Chemistry,US,America/Los_Angeles,2026-01-07 01:00:00,2,Filled at requested time,2026-01-04 00:32:25,T00482,0,0,
+TR000144,2026-01-03 22:21:00,Computer Science,United States,America/New_York,2026-01-07 21:00:00,2,Filled at requested time,2026-01-04 00:54:48,T00190,0,0,
+TR000145,2026-01-03 22:30:00,Physics,Canada,America/Toronto,2026-01-05 20:00:00,4,Moved to another time,2026-01-04 22:27:44,T01360,1,1,134.35
+TR000146,2026-01-03 22:31:00,French,United States,America/New_York,2026-01-05 21:00:00,1,Filled at requested time,2026-01-03 22:56:40,T01076,1,0,
+TR000147,2026-01-03 23:00:00,Computer Science,US,America/New_York,2026-01-05 19:00:00,1,Filled at requested time,2026-01-03 23:47:02,T01146,1,1,150.83
+TR000148,2026-01-03 23:33:00,Biology,Australia,Australia/Sydney,2026-01-09 08:00:00,2,Filled at requested time,2026-01-04 02:57:12,T00292,1,0,
+TR000149,2026-01-03 23:39:00,Math,Australia,Australia/Sydney,2026-01-06 06:00:00,2,Filled at requested time,2026-01-04 02:22:30,T01254,1,0,
+TR000150,2026-01-03 23:49:00,Math,United States,America/Chicago,2026-01-04 23:00:00,1,Filled at requested time,2026-01-04 00:00:56,T01043,1,1,328.38
+TR000151,2026-01-04 00:05:00,AP Calculus,Canada,America/Toronto,2026-01-08 16:00:00,1,Filled at requested time,2026-01-04 00:35:47,T01099,1,0,
+TR000152,2026-01-04 00:37:00,Biology,United States,America/New_York,2026-01-04 17:00:00,1,Filled at requested time,2026-01-04 01:34:18,T00471,1,0,
+TR000153,2026-01-04 00:59:00,Python,United States,America/New_York,2026-01-08 00:00:00,1,Filled at requested time,2026-01-04 01:33:16,T00295,1,1,224.16
+TR000154,2026-01-04 01:04:00,Math,United States,America/Los_Angeles,2026-01-04 23:00:00,1,Filled at requested time,2026-01-04 01:20:45,T01244,0,0,
+TR000155,2026-01-04 01:32:00,Math,Australia,Australia/Sydney,2026-01-06 08:00:00,2,Filled at requested time,2026-01-04 04:11:03,T00489,1,0,
+TR000156,2026-01-04 01:43:00,SAT,United States,America/New_York,2026-01-04 17:00:00,1,Filled at requested time,2026-01-04 02:45:44,T00850,1,0,
+TR000157,2026-01-04 01:47:00,Math,United States,America/New_York,2026-01-06 00:00:00,1,Filled at requested time,2026-01-04 02:29:30,T01294,1,0,
+TR000158,2026-01-04 02:08:00,Physics,US,America/New_York,2026-01-05 22:00:00,4,Filled at requested time,2026-01-04 08:29:32,T01265,1,0,
+TR000159,2026-01-04 02:51:00,SAT,Canada,America/Toronto,2026-01-05 22:00:00,4,Moved to another time,2026-01-04 21:54:22,T01417,0,0,
+TR000160,2026-01-04 02:53:00,English,United States,America/Los_Angeles,2026-01-04 21:00:00,2,Filled at requested time,2026-01-04 05:39:06,T01158,1,0,
+TR000161,2026-01-04 03:00:00,French,Australia,Australia/Sydney,2026-01-07 06:00:00,4,Filled at requested time,2026-01-04 09:37:56,T01230,1,0,
+TR000162,2026-01-04 03:31:00,Spanish,United States,America/Los_Angeles,2026-01-06 23:00:00,1,Filled at requested time,2026-01-04 03:37:02,T00973,1,0,
+TR000163,2026-01-04 03:33:00,Piano,United States,America/New_York,2026-01-05 18:00:00,3,Filled at requested time,2026-01-04 08:22:02,T00491,0,0,
+TR000164,2026-01-04 03:34:00,Math,United States,America/Los_Angeles,2026-01-06 21:00:00,2,Filled at requested time,2026-01-04 06:01:37,T00325,1,1,125.81
+TR000165,2026-01-04 03:45:00,Chemistry,United States,America/New_York,2026-01-04 21:00:00,1,Filled at requested time,2026-01-04 04:13:52,T00287,1,1,170.66
+TR000166,2026-01-04 03:46:00,Physics,United States,America/New_York,2026-01-05 20:00:00,4,Filled at requested time,2026-01-04 10:15:51,T00519,1,0,
+TR000167,2026-01-04 04:28:00,Singing,Canada,America/Vancouver,2026-01-06 01:00:00,3,Filled at requested time,2026-01-04 08:42:46,T00515,1,1,946.11
+TR000168,2026-01-04 04:36:00,Chemistry,United States,America/Chicago,2026-01-06 02:00:00,1,Filled at requested time,2026-01-04 06:07:58,T00907,1,0,
+TR000169,2026-01-04 04:37:00,Math,Australia,Australia/Sydney,2026-01-09 07:00:00,4,Filled at requested time,2026-01-04 11:08:47,T01294,0,0,
+TR000170,2026-01-04 04:41:00,physics,United States,America/Chicago,2026-01-06 00:00:00,1,Filled at requested time,2026-01-04 05:05:21,T00625,1,1,489.17
+TR000171,2026-01-04 05:11:00,French,Singapore,Asia/Singapore,2026-01-08 09:00:00,4,Moved to another time,2026-01-05 08:20:43,T00963,1,1,107.80
+TR000172,2026-01-04 05:50:00,Physics,India,Asia/Kolkata,2026-01-08 12:30:00,4,Filled at requested time,2026-01-04 12:00:57,T01265,0,0,
+TR000173,2026-01-04 07:11:00,Computer Science,Australia,Australia/Sydney,2026-01-09 05:00:00,1,Filled at requested time,2026-01-04 09:11:00,T00881,1,1,345.91
+TR000174,2026-01-04 08:06:00,Biology,India,Asia/Kolkata,2026-01-05 05:30:00,2,Filled at requested time,2026-01-04 10:37:42,T00112,0,0,
+TR000175,2026-01-04 09:15:00,AP Calculus,India,Asia/Kolkata,2026-01-05 11:30:00,2,Filled at requested time,2026-01-04 11:31:46,T01374,1,0,
+TR000176,2026-01-04 10:30:00,SAT Prep,United Arab Emirates,Asia/Dubai,2026-01-09 12:00:00,4,Filled at requested time,2026-01-04 17:07:09,T00850,1,0,
+TR000177,2026-01-04 10:47:00,Physics,United Kingdom,Europe/London,2026-01-06 11:00:00,4,Moved to another time,2026-01-06 03:44:04,T01370,0,0,
+TR000178,2026-01-04 11:09:00,Math,Australia,Australia/Sydney,2026-01-05 06:00:00,4,Filled at requested time,2026-01-04 18:29:52,T00792,0,0,
+TR000179,2026-01-04 11:49:00,Computer Science,Australia,Australia/Sydney,2026-01-05 07:00:00,2,Filled at requested time,2026-01-04 14:17:13,T00622,1,0,
+TR000180,2026-01-04 11:58:00,Math,Singapore,Asia/Singapore,2026-01-06 11:00:00,1,Filled at requested time,2026-01-04 12:39:00,T01282,1,0,
+TR000181,2026-01-04 12:19:00,Biology,India,Asia/Kolkata,2026-01-05 14:30:00,1,Filled at requested time,2026-01-04 12:38:30,T01236,1,1,130.71
+TR000182,2026-01-04 12:35:00,SAT,India,Asia/Kolkata,2026-01-05 06:30:00,1,Filled at requested time,2026-01-04 13:11:19,T00265,1,1,112.19
+TR000183,2026-01-04 13:20:00,Spanish,United Kingdom,Europe/London,2026-01-05 19:00:00,1,Filled at requested time,2026-01-04 13:25:46,T00367,0,0,
+TR000184,2026-01-04 14:24:00,Spanish,United States,America/New_York,2026-01-07 22:00:00,1,Filled at requested time,2026-01-04 14:53:31,T01011,1,0,
+TR000185,2026-01-04 14:46:00,Piano,United States,America/New_York,2026-01-08 23:00:00,2,Filled at requested time,2026-01-04 18:20:24,T00307,1,0,
+TR000186,2026-01-04 16:04:00,SAT,United Kingdom,Europe/London,2026-01-08 19:00:00,4,Moved to another time,2026-01-05 07:25:12,T01317,0,0,
+TR000187,2026-01-04 17:16:00,Math,Canada,America/Toronto,2026-01-08 18:00:00,1,Filled at requested time,2026-01-04 17:51:39,T00719,0,0,
+TR000188,2026-01-04 17:31:00,Piano,United Kingdom,Europe/London,2026-01-06 11:00:00,2,Filled at requested time,2026-01-04 19:49:23,T00542,0,0,
+TR000189,2026-01-04 17:42:00,Spanish,GB,Europe/London,2026-01-06 10:00:00,1,Filled at requested time,2026-01-04 17:55:26,T00555,0,0,
+TR000190,2026-01-04 17:46:00,Computer Science,United States,America/Chicago,2026-01-06 23:00:00,1,Filled at requested time,2026-01-04 18:57:46,T00746,1,0,
+TR000191,2026-01-04 18:01:00,Biology,United States,America/New_York,2026-01-06 19:00:00,1,Filled at requested time,2026-01-04 18:11:44,T01275,0,0,
+TR000192,2026-01-04 18:05:00,Math,United States,America/New_York,2026-01-06 15:00:00,2,Filled at requested time,2026-01-04 20:20:28,T01101,0,0,
+TR000193,2026-01-04 18:23:00,Spanish,United States,America/Chicago,2026-01-07 23:00:00,1,Filled at requested time,2026-01-04 19:08:00,T01011,1,0,
+TR000194,2026-01-04 18:25:00,Chemistry,Canada,America/Vancouver,2026-01-09 03:00:00,4,Filled at requested time,2026-01-05 01:29:25,T00287,1,0,
+TR000195,2026-01-04 18:31:00,Biology,Canada,America/Toronto,2026-01-05 17:00:00,1,Filled at requested time,2026-01-04 18:45:31,T00359,1,0,
+TR000196,2026-01-04 18:38:00,SAT,United States,America/New_York,2026-01-05 21:00:00,2,Filled at requested time,2026-01-04 21:31:42,T01201,0,0,
+TR000197,2026-01-04 18:42:00,Chemistry,United States,America/Chicago,2026-01-07 02:00:00,1,Filled at requested time,2026-01-04 18:51:55,T00247,1,0,
+TR000198,2026-01-04 18:50:00,Biology,United States,America/Los_Angeles,2026-01-07 01:00:00,1,Filled at requested time,2026-01-04 19:12:44,T01307,1,0,
+TR000199,2026-01-04 18:56:00,Physics,United Arab Emirates,Asia/Dubai,2026-01-05 14:00:00,4,Filled at requested time,2026-01-05 01:10:10,T01080,0,0,
