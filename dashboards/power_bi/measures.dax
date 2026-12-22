@@ -1,0 +1,15 @@
+Date = ADDCOLUMNS ( CALENDAR ( DATE ( 2026, 1, 1 ), DATE ( 2026, 9, 30 ) ), "Month", FORMAT ( [Date], "YYYY-MM" ), "Quarter", "Q" & QUARTER ( [Date] ) )
+
+Requests = COUNTROWS ( requests )
+Filled = SUM ( requests[filled] )
+Missed = [Requests] - [Filled]
+Fill Rate = DIVIDE ( [Filled], [Requests] )
+Offers per Request = DIVIDE ( SUM ( requests[offers] ), [Requests] )
+Offers to Open Tutors % = DIVIDE ( SUM ( requests[offers_open] ), SUM ( requests[offers] ) )
+Open Tutors per Request = AVERAGE ( requests[open_tutors] )
+Misses with an Open Tutor % = DIVIDE ( CALCULATE ( [Requests], requests[filled] = 0, requests[open_tutors] > 0 ), CALCULATE ( [Requests], requests[filled] = 0 ) )
+Median Hours to Allot = MEDIAN ( requests[hours_to_allot] )
+Fill Rate Previous Month = CALCULATE ( [Fill Rate], DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+Utilisation = DIVIDE ( SUM ( tutors[taught_hours_13w] ), SUM ( tutors[weekly_hours] ) * 13 )
+Offers per Tutor Week = DIVIDE ( SUM ( tutors[offers_13w] ), COUNTROWS ( tutors ) * 13 )
