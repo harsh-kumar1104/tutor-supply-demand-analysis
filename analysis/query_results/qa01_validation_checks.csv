@@ -1,0 +1,17 @@
+n,check_name,expected,actual,result
+1,Unique raw tutors = clean tutors,1420,1420,PASS
+2,Unique raw requests = requests in mart,19368,19368,PASS
+3,Unique raw offers = offers in mart,235445,235445,PASS
+4,Unique raw lessons = clean lessons,159170,159170,PASS
+5,Offers summed by request = offers in total,235445,235445,PASS
+6,Requests with a subject no tutor teaches,0,0,PASS
+7,Unmapped offer responses,0,0,PASS
+8,Unmapped lesson statuses,0,0,PASS
+9,Offer subject differs from request subject,0,0,PASS
+10,Requests with more than one allotted offer,0,0,PASS
+11,Filled requests = requests with an allotted offer,15799,15799,PASS
+12,Allotted before the request was made,0,0,PASS
+13,Customers without a completed trial,0,0,PASS
+14,Lost requests with a completed trial,0,0,PASS
+15,Lessons longer than 3 hours,0,0,PASS
+16,Tutor hours outside 0 to 23,0,0,PASS

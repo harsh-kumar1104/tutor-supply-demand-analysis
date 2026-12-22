@@ -1,0 +1,28 @@
+kpi,sql,pandas,match
+requests 2026-01,1959.0,1959.0,True
+filled % 2026-01,84.1,84.07,True
+requests 2026-02,1860.0,1860.0,True
+filled % 2026-02,81.7,81.67,True
+requests 2026-03,2073.0,2073.0,True
+filled % 2026-03,80.9,80.9,True
+requests 2026-04,2143.0,2143.0,True
+filled % 2026-04,81.4,81.43,True
+requests 2026-05,2169.0,2169.0,True
+filled % 2026-05,81.4,81.37,True
+requests 2026-06,1799.0,1799.0,True
+filled % 2026-06,83.5,83.55,True
+requests 2026-07,1950.0,1950.0,True
+filled % 2026-07,83.7,83.69,True
+requests 2026-08,2617.0,2617.0,True
+filled % 2026-08,79.3,79.29,True
+requests 2026-09,2798.0,2798.0,True
+filled % 2026-09,79.9,79.91,True
+offers to open and free tutors,32302.0,32302.0,True
+accepted % when open,34.0,34.02,True
+offers to closed or busy tutors,203143.0,203143.0,True
+requests: Filled at requested time,15799.0,15799.0,True
+customers %: Filled at requested time,23.9,23.86,True
+requests: Moved to another time,2844.0,2844.0,True
+customers %: Moved to another time,18.7,18.71,True
+"requests: Lost, no tutor found",725.0,725.0,True
+"customers %: Lost, no tutor found",0.0,0.0,True

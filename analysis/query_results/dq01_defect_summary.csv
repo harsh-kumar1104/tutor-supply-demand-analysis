@@ -1,0 +1,11 @@
+n,table_name,defect,affected,treatment
+1,tutors,Exact duplicate rows,17,Keep one row
+2,availability,Exact duplicate rows,58,Keep one row
+3,availability,12-hour clock format,1057,Parse both formats to an hour
+4,availability,End time earlier than start,39,Swap start and end
+5,requests,Exact duplicate rows,174,Keep one row
+6,requests,Missing student time zone,220,Use the most common zone for the country
+7,offers,Exact duplicate rows,1412,Keep one row
+8,offers,Response stamped before the offer,223,"Blank the response time, keep the answer"
+9,lessons,Exact duplicate rows,795,Keep one row
+10,lessons,Duration over 5 hours,426,Reset to the standard 55 minutes

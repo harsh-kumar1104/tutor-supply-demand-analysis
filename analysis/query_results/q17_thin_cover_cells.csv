@@ -1,0 +1,4 @@
+subject,region,time_block,requests,open_tutors,filled_pct,missed,tutors_to_reach_5_open
+French,Asia-Pacific and Gulf,Weekday 15:00-18:00,42,2.9,76.2,10,3
+Biology,Asia-Pacific and Gulf,Weekday 15:00-18:00,41,4.5,85.4,6,1
+Piano,Asia-Pacific and Gulf,Weekday 15:00-18:00,59,5.0,84.7,9,1

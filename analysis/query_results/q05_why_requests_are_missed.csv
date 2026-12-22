@@ -1,0 +1,4 @@
+miss_reason,requests,share_of_missed_pct,open_tutors,tutors_asked,open_tutors_asked
+1 No tutor open at that hour,12,0.3,0.0,20.0,0.0
+"2 Open tutors existed, none was asked",678,19.0,9.4,20.0,0.0
+"3 Open tutors asked, none accepted",2879,80.7,17.9,20.0,2.3

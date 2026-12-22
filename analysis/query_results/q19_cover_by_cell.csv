@@ -1,0 +1,169 @@
+subject,region,time_block,requests,open_tutors,filled
+AP Calculus,Asia-Pacific and Gulf,Weekday 15:00-18:00,56,6.6,47
+AP Calculus,Asia-Pacific and Gulf,Weekday after 18:00,57,8.3,44
+AP Calculus,Asia-Pacific and Gulf,Weekday before 15:00,18,6.1,17
+AP Calculus,Asia-Pacific and Gulf,Weekend,47,8.6,41
+AP Calculus,North America,Weekday 15:00-18:00,133,9.6,121
+AP Calculus,North America,Weekday after 18:00,201,10.5,179
+AP Calculus,North America,Weekday before 15:00,69,10.5,59
+AP Calculus,North America,Weekend,158,9.4,135
+AP Calculus,United Kingdom,Weekday 15:00-18:00,19,14.9,19
+AP Calculus,United Kingdom,Weekday after 18:00,32,7.6,29
+AP Calculus,United Kingdom,Weekday before 15:00,9,6.2,8
+AP Calculus,United Kingdom,Weekend,32,10.7,28
+Biology,Asia-Pacific and Gulf,Weekday 15:00-18:00,41,4.5,35
+Biology,Asia-Pacific and Gulf,Weekday after 18:00,56,9.0,49
+Biology,Asia-Pacific and Gulf,Weekday before 15:00,19,5.3,13
+Biology,Asia-Pacific and Gulf,Weekend,48,7.3,44
+Biology,North America,Weekday 15:00-18:00,135,7.9,112
+Biology,North America,Weekday after 18:00,160,8.0,125
+Biology,North America,Weekday before 15:00,63,11.5,55
+Biology,North America,Weekend,145,9.4,128
+Biology,United Kingdom,Weekday 15:00-18:00,19,16.2,17
+Biology,United Kingdom,Weekday after 18:00,24,7.7,22
+Biology,United Kingdom,Weekday before 15:00,11,5.6,10
+Biology,United Kingdom,Weekend,17,9.2,13
+Chemistry,Asia-Pacific and Gulf,Weekday 15:00-18:00,69,7.8,55
+Chemistry,Asia-Pacific and Gulf,Weekday after 18:00,91,14.1,80
+Chemistry,Asia-Pacific and Gulf,Weekday before 15:00,26,7.7,24
+Chemistry,Asia-Pacific and Gulf,Weekend,74,8.3,56
+Chemistry,North America,Weekday 15:00-18:00,222,10.2,191
+Chemistry,North America,Weekday after 18:00,300,12.8,259
+Chemistry,North America,Weekday before 15:00,86,16.1,66
+Chemistry,North America,Weekend,243,11.2,204
+Chemistry,United Kingdom,Weekday 15:00-18:00,38,22.3,35
+Chemistry,United Kingdom,Weekday after 18:00,47,11.1,38
+Chemistry,United Kingdom,Weekday before 15:00,17,14.8,11
+Chemistry,United Kingdom,Weekend,38,11.8,34
+Computer Science,Asia-Pacific and Gulf,Weekday 15:00-18:00,124,13.0,96
+Computer Science,Asia-Pacific and Gulf,Weekday after 18:00,160,18.3,140
+Computer Science,Asia-Pacific and Gulf,Weekday before 15:00,58,13.3,46
+Computer Science,Asia-Pacific and Gulf,Weekend,120,13.5,96
+Computer Science,North America,Weekday 15:00-18:00,371,12.4,266
+Computer Science,North America,Weekday after 18:00,440,19.1,373
+Computer Science,North America,Weekday before 15:00,131,18.3,95
+Computer Science,North America,Weekend,358,20.1,293
+Computer Science,United Kingdom,Weekday 15:00-18:00,74,25.0,63
+Computer Science,United Kingdom,Weekday after 18:00,86,11.6,58
+Computer Science,United Kingdom,Weekday before 15:00,30,17.5,21
+Computer Science,United Kingdom,Weekend,51,20.0,38
+English,Asia-Pacific and Gulf,Weekday 15:00-18:00,85,11.8,60
+English,Asia-Pacific and Gulf,Weekday after 18:00,132,18.3,110
+English,Asia-Pacific and Gulf,Weekday before 15:00,43,7.9,29
+English,Asia-Pacific and Gulf,Weekend,91,10.9,74
+English,North America,Weekday 15:00-18:00,282,14.0,235
+English,North America,Weekday after 18:00,350,15.2,299
+English,North America,Weekday before 15:00,114,18.9,94
+English,North America,Weekend,309,17.4,263
+English,United Kingdom,Weekday 15:00-18:00,68,26.1,62
+English,United Kingdom,Weekday after 18:00,65,13.4,54
+English,United Kingdom,Weekday before 15:00,19,11.7,14
+English,United Kingdom,Weekend,54,18.2,49
+French,Asia-Pacific and Gulf,Weekday 15:00-18:00,42,2.9,32
+French,Asia-Pacific and Gulf,Weekday after 18:00,48,5.6,44
+French,Asia-Pacific and Gulf,Weekday before 15:00,20,4.0,15
+French,Asia-Pacific and Gulf,Weekend,38,4.1,33
+French,North America,Weekday 15:00-18:00,111,5.6,99
+French,North America,Weekday after 18:00,156,7.8,131
+French,North America,Weekday before 15:00,45,7.4,39
+French,North America,Weekend,122,6.5,100
+French,United Kingdom,Weekday 15:00-18:00,8,11.4,7
+French,United Kingdom,Weekday after 18:00,25,5.8,23
+French,United Kingdom,Weekday before 15:00,6,7.0,6
+French,United Kingdom,Weekend,33,4.9,27
+Guitar,Asia-Pacific and Gulf,Weekday 15:00-18:00,56,6.3,47
+Guitar,Asia-Pacific and Gulf,Weekday after 18:00,70,9.6,61
+Guitar,Asia-Pacific and Gulf,Weekday before 15:00,27,5.3,21
+Guitar,Asia-Pacific and Gulf,Weekend,57,7.0,48
+Guitar,North America,Weekday 15:00-18:00,189,9.9,152
+Guitar,North America,Weekday after 18:00,210,11.1,172
+Guitar,North America,Weekday before 15:00,74,11.6,68
+Guitar,North America,Weekend,189,11.3,166
+Guitar,United Kingdom,Weekday 15:00-18:00,34,15.6,33
+Guitar,United Kingdom,Weekday after 18:00,37,8.4,32
+Guitar,United Kingdom,Weekday before 15:00,8,8.6,7
+Guitar,United Kingdom,Weekend,26,9.0,22
+Math,Asia-Pacific and Gulf,Weekday 15:00-18:00,273,21.1,196
+Math,Asia-Pacific and Gulf,Weekday after 18:00,320,32.8,245
+Math,Asia-Pacific and Gulf,Weekday before 15:00,122,18.7,80
+Math,Asia-Pacific and Gulf,Weekend,258,19.8,187
+Math,North America,Weekday 15:00-18:00,788,27.7,587
+Math,North America,Weekday after 18:00,903,30.9,665
+Math,North America,Weekday before 15:00,326,39.4,259
+Math,North America,Weekend,824,34.6,620
+Math,United Kingdom,Weekday 15:00-18:00,122,51.7,106
+Math,United Kingdom,Weekday after 18:00,150,28.8,117
+Math,United Kingdom,Weekday before 15:00,48,27.7,39
+Math,United Kingdom,Weekend,114,32.6,84
+Physics,Asia-Pacific and Gulf,Weekday 15:00-18:00,107,8.7,85
+Physics,Asia-Pacific and Gulf,Weekday after 18:00,117,16.6,104
+Physics,Asia-Pacific and Gulf,Weekday before 15:00,34,9.2,28
+Physics,Asia-Pacific and Gulf,Weekend,97,10.1,66
+Physics,North America,Weekday 15:00-18:00,251,10.6,193
+Physics,North America,Weekday after 18:00,337,13.2,271
+Physics,North America,Weekday before 15:00,116,17.3,96
+Physics,North America,Weekend,298,14.5,234
+Physics,United Kingdom,Weekday 15:00-18:00,32,22.8,31
+Physics,United Kingdom,Weekday after 18:00,63,12.2,56
+Physics,United Kingdom,Weekday before 15:00,16,10.3,11
+Physics,United Kingdom,Weekend,50,18.2,42
+Piano,Asia-Pacific and Gulf,Weekday 15:00-18:00,59,5.0,50
+Piano,Asia-Pacific and Gulf,Weekday after 18:00,59,9.8,53
+Piano,Asia-Pacific and Gulf,Weekday before 15:00,26,5.8,23
+Piano,Asia-Pacific and Gulf,Weekend,46,5.8,41
+Piano,North America,Weekday 15:00-18:00,153,8.4,130
+Piano,North America,Weekday after 18:00,194,9.7,154
+Piano,North America,Weekday before 15:00,65,11.8,55
+Piano,North America,Weekend,156,11.8,139
+Piano,United Kingdom,Weekday 15:00-18:00,32,15.2,28
+Piano,United Kingdom,Weekday after 18:00,29,9.1,26
+Piano,United Kingdom,Weekday before 15:00,6,8.7,6
+Piano,United Kingdom,Weekend,21,10.4,20
+Python,Asia-Pacific and Gulf,Weekday 15:00-18:00,73,8.4,56
+Python,Asia-Pacific and Gulf,Weekday after 18:00,64,14.2,54
+Python,Asia-Pacific and Gulf,Weekday before 15:00,26,7.8,20
+Python,Asia-Pacific and Gulf,Weekend,65,6.5,43
+Python,North America,Weekday 15:00-18:00,189,12.7,160
+Python,North America,Weekday after 18:00,224,14.2,200
+Python,North America,Weekday before 15:00,77,17.0,68
+Python,North America,Weekend,202,13.5,176
+Python,United Kingdom,Weekday 15:00-18:00,43,22.1,40
+Python,United Kingdom,Weekday after 18:00,37,13.6,31
+Python,United Kingdom,Weekday before 15:00,15,12.0,11
+Python,United Kingdom,Weekend,33,14.3,28
+SAT,Asia-Pacific and Gulf,Weekday 15:00-18:00,93,9.5,73
+SAT,Asia-Pacific and Gulf,Weekday after 18:00,113,16.8,93
+SAT,Asia-Pacific and Gulf,Weekday before 15:00,47,11.9,39
+SAT,Asia-Pacific and Gulf,Weekend,81,12.1,68
+SAT,North America,Weekday 15:00-18:00,282,17.2,234
+SAT,North America,Weekday after 18:00,353,21.9,301
+SAT,North America,Weekday before 15:00,107,18.4,91
+SAT,North America,Weekend,307,18.5,243
+SAT,United Kingdom,Weekday 15:00-18:00,45,23.8,40
+SAT,United Kingdom,Weekday after 18:00,70,14.2,58
+SAT,United Kingdom,Weekday before 15:00,22,12.5,14
+SAT,United Kingdom,Weekend,51,14.3,44
+Singing,Asia-Pacific and Gulf,Weekday 15:00-18:00,23,3.0,18
+Singing,Asia-Pacific and Gulf,Weekday after 18:00,30,10.3,28
+Singing,Asia-Pacific and Gulf,Weekday before 15:00,5,4.0,5
+Singing,Asia-Pacific and Gulf,Weekend,20,3.8,17
+Singing,North America,Weekday 15:00-18:00,74,6.6,65
+Singing,North America,Weekday after 18:00,93,7.2,84
+Singing,North America,Weekday before 15:00,29,8.9,27
+Singing,North America,Weekend,70,6.8,67
+Singing,United Kingdom,Weekday 15:00-18:00,5,12.6,5
+Singing,United Kingdom,Weekday after 18:00,19,7.1,18
+Singing,United Kingdom,Weekday before 15:00,7,6.1,7
+Singing,United Kingdom,Weekend,7,3.3,4
+Spanish,Asia-Pacific and Gulf,Weekday 15:00-18:00,92,5.8,70
+Spanish,Asia-Pacific and Gulf,Weekday after 18:00,128,9.9,97
+Spanish,Asia-Pacific and Gulf,Weekday before 15:00,44,8.0,33
+Spanish,Asia-Pacific and Gulf,Weekend,106,8.6,82
+Spanish,North America,Weekday 15:00-18:00,306,15.0,259
+Spanish,North America,Weekday after 18:00,401,18.5,355
+Spanish,North America,Weekday before 15:00,123,14.9,102
+Spanish,North America,Weekend,305,15.8,266
+Spanish,United Kingdom,Weekday 15:00-18:00,46,17.4,42
+Spanish,United Kingdom,Weekday after 18:00,70,15.0,60
+Spanish,United Kingdom,Weekday before 15:00,17,7.1,13
+Spanish,United Kingdom,Weekend,51,12.5,47

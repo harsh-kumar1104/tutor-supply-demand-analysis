@@ -1,0 +1,13 @@
+region,time_block,requests,filled_pct,open_tutors_per_request,under_5_open_tutors_pct
+Asia-Pacific and Gulf,Weekday 15:00-18:00,1193,77.1,11.1,26.2
+Asia-Pacific and Gulf,Weekday after 18:00,1445,83.2,18.0,12.2
+Asia-Pacific and Gulf,Weekday before 15:00,515,76.3,10.9,20.4
+Asia-Pacific and Gulf,Weekend,1148,78.0,11.6,19.0
+North America,Weekday 15:00-18:00,3486,80.4,15.4,4.0
+North America,Weekday after 18:00,4322,82.6,18.0,1.4
+North America,Weekday before 15:00,1425,82.4,20.8,3.4
+North America,Weekend,3686,82.3,18.8,4.0
+United Kingdom,Weekday 15:00-18:00,585,90.3,27.5,0.0
+United Kingdom,Weekday after 18:00,754,82.5,15.0,6.2
+United Kingdom,Weekday before 15:00,231,77.1,14.7,13.4
+United Kingdom,Weekend,578,83.0,17.4,12.8
